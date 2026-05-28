@@ -1,0 +1,3 @@
+Assignment (09/02/2026)
+Assignment Name :AI Around Me
+Description : List 10 real-life AI applications you use daily and explain how ML might work behind each in 1–2 lines.

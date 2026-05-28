@@ -1,0 +1,2 @@
+Assignment Name : NLP Mini App
+Description : Build a chatbot, fake news detector, or keyword extractor.

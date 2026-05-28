@@ -1,0 +1,2 @@
+Assignment Name : Semantic Meaning
+Description : Find 5 word pairs and explain semantic similarity.

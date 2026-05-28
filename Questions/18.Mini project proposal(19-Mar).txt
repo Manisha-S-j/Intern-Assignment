@@ -1,0 +1,2 @@
+Assignment Name : Mini Project Proposal
+Description : Submit a 1-page proposal with problem, dataset, algorithm, expected output.

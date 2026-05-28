@@ -1,0 +1,2 @@
+Assignment Name : Build Your First Dataset
+Description : Create a dataset (e.g., study hours vs marks), identify features & labels, predict relationship.

@@ -1,0 +1,2 @@
+Assignment Name : Movie Review Analyzer
+Description : Build a simple sentiment analyzer and test on 5 reviews.

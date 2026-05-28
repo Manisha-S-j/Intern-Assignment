@@ -1,0 +1,2 @@
+Assignment Name : Prompt Engineer
+Description : Write prompts for resume, business idea, study plan and compare weak vs strong prompts.

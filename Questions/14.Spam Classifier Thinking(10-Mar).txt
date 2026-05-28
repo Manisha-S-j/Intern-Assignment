@@ -1,0 +1,2 @@
+Assignment Name : Spam Classifier Thinking
+Description : Design a spam detection system: features, data needed, possible mistakes.

@@ -1,0 +1,2 @@
+Assignment Name : ML Idea Generator
+Description : Suggest ML problems in college, healthcare, shopping and describe input → output.

@@ -1,0 +1,4 @@
+Assignment (12/02/2026)
+
+Assignment Name : Smart Input Program
+Description : Build a Python program that takes name, age, hobby and prints a personalized message while categorizing age using conditionals.

@@ -1,0 +1,2 @@
+Assignment Name : Break the AI
+Description : Try confusing an LLM with tricky prompts and document results

@@ -1,0 +1,2 @@
+Assignment Name : House Price Predictor
+Description : Train a Linear Regression model, predict prices, and test with new input.
